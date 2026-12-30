@@ -10,6 +10,10 @@
     />
     <meta name="author" content="Devansh Panirwala" />
     <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta
       name="google-site-verification"
       content="rXZTKLbRIgbXS13zv22C8kvBth78JJu9YiJpC2Nhyf8"
     />
@@ -19,6 +23,20 @@
       rel="apple-touch-icon"
       sizes="180x180"
       href="./apple-touch-icon.png"
+    />
+
+    <!-- AI Agent & Machine-Readable Discovery -->
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="https://devansh1305.github.io/llms-full.txt"
+      title="Devansh Panirwala Resume (Markdown for AI Agents)"
+    />
+    <link
+      rel="alternate"
+      type="application/json"
+      href="https://devansh1305.github.io/resume.json"
+      title="Devansh Panirwala Resume (JSON Resume)"
     />
 
     <!-- PWA & Mobile App -->
@@ -43,7 +61,10 @@
     <!-- Open Graph -->
     <meta property="og:site_name" content="Devansh Panirwala" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Devansh" />
+    <meta property="profile:last_name" content="Panirwala" />
+    <meta property="profile:username" content="devansh1305" />
     <meta
       property="og:title"
       content="Devansh Panirwala | Senior Software Engineer"
@@ -101,15 +122,27 @@
       {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
+        "name": "Devansh Panirwala | Senior Software Engineer",
         "url": "https://devansh1305.github.io/",
         "mainEntity": {
           "@type": "Person",
+          "@id": "https://devansh1305.github.io/#person",
           "name": "Devansh Panirwala",
-          "alternateName": "Dave",
+          "alternateName": ["Dave Panirwala", "Dave", "devansh1305"],
+          "description": "Senior Software Engineer at Allegion, AWS Certified Developer, M.S. in Computer Science from Georgia Tech, and B.S. in Computer Science from Purdue University specializing in cloud-native backend systems, DevOps, IoT, and AI agent orchestration.",
           "jobTitle": "Senior Software Engineer",
           "worksFor": {
             "@type": "Organization",
             "name": "Allegion"
+          },
+          "homeLocation": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Indianapolis",
+              "addressRegion": "IN",
+              "addressCountry": "US"
+            }
           },
           "alumniOf": [
             {
@@ -121,6 +154,58 @@
               "name": "Purdue University"
             }
           ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "AWS Certified Developer",
+              "credentialCategory": "certification",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Amazon Web Services"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Master of Science in Computer Science",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@type": "CollegeOrUniversity",
+                "name": "Georgia Institute of Technology"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Bachelor of Science in Computer Science",
+              "credentialCategory": "degree",
+              "recognizedBy": {
+                "@type": "CollegeOrUniversity",
+                "name": "Purdue University"
+              }
+            }
+          ],
+          "knowsAbout": [
+            "Software Engineering",
+            "Cloud Architecture",
+            "AWS",
+            "Microsoft Azure",
+            "C#",
+            ".NET Core",
+            "Python",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "LLM Orchestration",
+            "Autonomous AI Agents",
+            "Digital Twin",
+            "Robotic Process Automation",
+            "Docker",
+            "Kubernetes",
+            "DevOps",
+            "PostgreSQL",
+            "MQTT",
+            "IoT"
+          ],
+          "knowsLanguage": ["English", "Gujarati", "Hindi"],
           "url": "https://devansh1305.github.io/",
           "image": "https://devansh1305.github.io/og-image.png",
           "email": "mailto:devanshpanirwala@gmail.com",

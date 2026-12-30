@@ -1,13 +1,31 @@
+import fs from "node:fs";
+import path from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
+
+function injectPrerenderedHtml() {
+  return {
+    name: "inject-prerendered-html",
+    transformIndexHtml(html) {
+      const ssrHtmlPath = path.resolve(process.cwd(), ".ssr-temp/app.html");
+      if (!fs.existsSync(ssrHtmlPath)) return html;
+      const appHtml = fs.readFileSync(ssrHtmlPath, "utf8");
+      return html.replace(
+        '<div id="root"></div>',
+        `<div id="root">${appHtml}</div>`,
+      );
+    },
+  };
+}
 
 export default defineConfig({
   base: process.env.VITE_BASE_PATH || "/",
   plugins: [
     react(),
     tailwindcss(),
+    injectPrerenderedHtml(),
     VitePWA({
       registerType: "autoUpdate",
       includeAssets: [
@@ -16,6 +34,10 @@ export default defineConfig({
         "og-image.png",
         "robots.txt",
         "oembed.json",
+        "llms.txt",
+        "llms-full.txt",
+        "resume.json",
+        "sitemap.xml",
       ],
       manifest: {
         id: "/",
@@ -61,10 +83,16 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ["**/*.{js,css,html,ico,png,svg,woff2,json}"],
+        globPatterns: ["**/*.{js,css,html,ico,png,svg,woff2,json,txt,xml}"],
         globIgnores: ["**/resume_gatsby/**"],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
-        navigateFallbackDenylist: [/^\/resume_gatsby/],
+        navigateFallbackDenylist: [
+          /^\/resume_gatsby/,
+          /^\/llms(-full)?\.txt$/,
+          /^\/resume\.json$/,
+          /^\/sitemap\.xml$/,
+          /^\/oembed\.json$/,
+        ],
         runtimeCaching: [
           {
             urlPattern: /\.gif$/i,

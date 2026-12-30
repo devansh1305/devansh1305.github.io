@@ -1,0 +1,93 @@
+# Devansh Panirwala (Dave) | Senior Software Engineer
+
+> Canonical URL: https://devansh1305.github.io/
+> Email: devanshpanirwala@gmail.com
+> GitHub: https://github.com/devansh1305
+> LinkedIn: https://www.linkedin.com/in/devanshpanirwala
+
+## About
+
+Hello there!
+
+I'm Devansh Panirwala (feel free to call me Dave), a Senior Software Engineer at Allegion, an AWS Certified Developer, and a Master of Science in Computer Science graduate from Georgia Tech (after earning my B.S. in Computer Science at Purdue University).
+
+What drives me most in software engineering is designing resilient, scalable systems, from cloud-native microservices, DevOps pipelines, and IoT integrations to modern AI capabilities like LLM orchestration and autonomous agent workflows. Across manufacturing, healthcare, insurance, and university research, I enjoy working across the full stack while gravitating toward backend architecture, performance optimization, and security.
+
+What I love about software development is how layers of abstraction bring diverse technologies and people from all walks of life together toward a shared goal. I got into computer science to build practical, innovative solutions that genuinely improve people's lives.
+
+Outside of work, I enjoy exchanging ideas with people from different backgrounds about current global challenges and how emerging technologies can help solve them. I also love cooking. It's my favorite way to unwind, and I still find it funny how closely following a good recipe resembles architecting clean software.
+
+Feel free to reach out at devanshpanirwala@gmail.com if you'd like to connect or collaborate!
+
+## Work Experience
+
+### Allegion
+- **Role:** Senior Software Engineer – Robotic Process Automation (RPA) & Digital Twin
+- **Period:** Jul 2023 – Present
+- **Location:** Indianapolis, Indiana, US
+- **Technologies & Focus:** Azure, .NET Core (C#), React, Node.js, Python, LLM Orchestration, Autonomous Agents, TCP/IP, MQTT, InfluxDB, DevOps & CI/CD
+
+### DMI (Digital Mobile Innovation, LLC)
+- **Role:** Software Engineer II – Computational Modeling & Simulation, Insurance
+- **Period:** Jun 2021 – Jul 2023
+- **Location:** Indianapolis, Indiana, US
+- **Technologies & Focus:** React, Redux, TypeScript, Node.js, AWS, Gatsby, DynamoDB, Elasticsearch, PySpark
+
+### Purdue University
+- **Role:** Undergraduate Research Assistant
+- **Period:** May 2020 – May 2021
+- **Location:** West Lafayette, Indiana, US
+- **Technologies & Focus:** Python, Django, Docker, AWS CDK, Ethereum, PyTorch (1D-CNN, LSTM), Differential Privacy
+
+### ITaP Informatics, Purdue University
+- **Role:** Software Engineer
+- **Period:** May 2018 – Aug 2020
+- **Location:** West Lafayette, Indiana, US
+- **Technologies & Focus:** React, ASP.NET, C#, MVC, PostgreSQL, SQL/LINQ, LinkedIn API
+
+### Purdue University
+- **Role:** Undergraduate Teaching Assistant – CS 252 (Systems Programming)
+- **Period:** Jan 2019 – May 2019
+- **Location:** West Lafayette, Indiana, US
+- **Technologies & Focus:** C++, Bash, GDB, JavaScript, HTML, CSS
+
+## Education
+
+### Georgia Institute of Technology
+- **Degree:** Master of Science in Computer Science
+- **Period:** 2022 – 2026
+- **Location:** Atlanta, Georgia, US
+
+### Purdue University
+- **Degree:** Bachelor of Science in Computer Science
+- **Period:** 2017 – 2021
+- **Location:** West Lafayette, Indiana, US
+
+### Delhi Public School, Doha, Qatar
+- **Degree:** High School, CBSE
+- **Period:** 2007 – 2017
+- **Location:** Doha, Qatar
+
+## Certifications
+
+- **AWS Certified Developer** (Amazon Web Services)
+
+## Technical Skills
+
+- **Programming Languages:** C#, Python, TypeScript, JavaScript, C, C++, Java, SQL
+- **Frontend & Web:** React, Redux, Blazor, HTML5, CSS3, Tailwind CSS
+- **Backend & APIs:** ASP.NET Core, Node.js, Django, Spring Boot, REST, TCP/IP, MQTT
+- **Cloud & DevOps:** AWS, Microsoft Azure, Docker, Kubernetes, CI/CD, AWS CDK
+- **Databases & Search:** PostgreSQL, MySQL, DynamoDB, MongoDB, InfluxDB, Elasticsearch
+- **AI, ML & Data Engineering:** LLM Orchestration, Autonomous Agents, PyTorch, PySpark, Scikit-Learn
+- **Testing & Healthcare Standards:** NUnit, Automated Testing, FHIR HL7, CMS
+
+## Languages
+
+- **English:** I'm fluent in English.
+- **Gujarati:** Gujarati is my native language.
+- **Hindi:** I am fluent in Hindi as well.
+
+## Philanthropy & Community
+
+- **Boiler Out Volunteer Program:** Volunteered in and around the Lafayette area for over two years, supporting local community initiatives.

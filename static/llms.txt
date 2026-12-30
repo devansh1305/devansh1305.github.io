@@ -1,0 +1,24 @@
+# Devansh Panirwala
+
+> Senior Software Engineer at Allegion, M.S. in Computer Science from Georgia Institute of Technology, B.S. in Computer Science from Purdue University, and AWS Certified Developer.
+
+## Quick Facts
+
+- **Full Name:** Devansh Panirwala (Dave)
+- **Current Role:** Senior Software Engineer – Robotic Process Automation (RPA) & Digital Twin at Allegion (Indianapolis, Indiana, US)
+- **Education:** Master of Science in Computer Science, Georgia Institute of Technology (2022 – 2026); Bachelor of Science in Computer Science, Purdue University (2017 – 2021)
+- **Certification:** AWS Certified Developer (Amazon Web Services)
+- **Contact:** devanshpanirwala@gmail.com
+
+## Machine-Readable Artifacts
+
+- [Full Resume in Markdown](https://devansh1305.github.io/llms-full.txt): Complete biography, work experience, education, skills, languages, and community work.
+- [JSON Resume](https://devansh1305.github.io/resume.json): Structured resume following the open JSON Resume schema.
+- [oEmbed Metadata](https://devansh1305.github.io/oembed.json): Embed and preview metadata for chat apps and external websites.
+- [Sitemap](https://devansh1305.github.io/sitemap.xml): XML sitemap for search engines and crawlers.
+
+## Profiles
+
+- [Website](https://devansh1305.github.io/)
+- [GitHub](https://github.com/devansh1305)
+- [LinkedIn](https://www.linkedin.com/in/devanshpanirwala)

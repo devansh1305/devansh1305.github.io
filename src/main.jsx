@@ -1,5 +1,5 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { registerSW } from "virtual:pwa-register";
 import App from "./App";
 import { ThemeProvider } from "./context/ThemeContext";
@@ -7,10 +7,17 @@ import "./css/global.css";
 
 registerSW({ immediate: true });
 
-createRoot(document.getElementById("root")).render(
+const rootEl = document.getElementById("root");
+const appTree = (
   <StrictMode>
     <ThemeProvider>
       <App />
     </ThemeProvider>
-  </StrictMode>,
+  </StrictMode>
 );
+
+if (rootEl.hasChildNodes()) {
+  hydrateRoot(rootEl, appTree);
+} else {
+  createRoot(rootEl).render(appTree);
+}
