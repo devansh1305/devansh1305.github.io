@@ -1,6 +1,6 @@
 # Devansh Panirwala | Personal Website
 
-Personal resume and portfolio website hosted on GitLab Pages at [devanshpanirwala.gitlab.io](https://devanshpanirwala.gitlab.io/).
+Personal resume and portfolio website hosted on GitHub Pages at [devansh1305.github.io](https://devansh1305.github.io/).
 
 ## Tech Stack
 
