@@ -15,8 +15,35 @@
     />
     <link rel="canonical" href="https://devansh1305.github.io/" />
     <link rel="icon" type="image/png" href="./favicon.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./apple-touch-icon.png"
+    />
+
+    <!-- PWA & Mobile App -->
+    <meta
+      name="theme-color"
+      content="#121212"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Devansh" />
 
     <!-- Open Graph -->
+    <meta property="og:site_name" content="Devansh Panirwala" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
     <meta
       property="og:title"
       content="Devansh Panirwala | Senior Software Engineer"
@@ -25,14 +52,24 @@
       property="og:description"
       content="Senior Software Engineer at Allegion, M.S. in Computer Science at Georgia Tech, and AWS Certified Developer."
     />
-    <meta property="og:type" content="website" />
     <meta property="og:url" content="https://devansh1305.github.io/" />
     <meta
       property="og:image"
-      content="https://devansh1305.github.io/share.png"
+      content="https://devansh1305.github.io/og-image.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://devansh1305.github.io/og-image.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Devansh Panirwala, Senior Software Engineer at Allegion, M.S. CS Georgia Tech, B.S. CS Purdue, AWS Certified Developer"
     />
 
-    <!-- Twitter -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -44,8 +81,56 @@
     />
     <meta
       name="twitter:image"
-      content="https://devansh1305.github.io/share.png"
+      content="https://devansh1305.github.io/og-image.png"
     />
+    <meta
+      name="twitter:image:alt"
+      content="Devansh Panirwala, Senior Software Engineer at Allegion"
+    />
+
+    <!-- oEmbed Discovery -->
+    <link
+      rel="alternate"
+      type="application/json+oembed"
+      href="https://devansh1305.github.io/oembed.json"
+      title="Devansh Panirwala | Senior Software Engineer"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://devansh1305.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Devansh Panirwala",
+          "alternateName": "Dave",
+          "jobTitle": "Senior Software Engineer",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Allegion"
+          },
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Georgia Institute of Technology"
+            },
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Purdue University"
+            }
+          ],
+          "url": "https://devansh1305.github.io/",
+          "image": "https://devansh1305.github.io/og-image.png",
+          "email": "mailto:devanshpanirwala@gmail.com",
+          "sameAs": [
+            "https://github.com/devansh1305",
+            "https://www.linkedin.com/in/devanshpanirwala"
+          ]
+        }
+      }
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

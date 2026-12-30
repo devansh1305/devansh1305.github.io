@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Devansh Panirwala",
+  "provider_url": "https://devansh1305.github.io/",
+  "title": "Devansh Panirwala | Senior Software Engineer",
+  "author_name": "Devansh Panirwala",
+  "author_url": "https://devansh1305.github.io/",
+  "thumbnail_url": "https://devansh1305.github.io/og-image.png",
+  "thumbnail_width": 1200,
+  "thumbnail_height": 630,
+  "width": 800,
+  "height": 600,
+  "html": "<iframe src=\"https://devansh1305.github.io/\" width=\"800\" height=\"600\" title=\"Devansh Panirwala | Senior Software Engineer\" frameborder=\"0\" loading=\"lazy\" allowfullscreen></iframe>"
+}
